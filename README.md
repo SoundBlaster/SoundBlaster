@@ -1,57 +1,58 @@
-# Hey, I’m Egor Merkushev 👋
+<p align="center">
+  <img src="assets/name.svg" width="36%" alt="Egor Merkushev"><a
+    href="https://github.com/0al-spec/SpecGraph"><img src="assets/specgraph.svg" width="21%" alt="SpecGraph"></a><a
+    href="https://github.com/0al-spec/SpecPM"><img src="assets/specpm.svg" width="21%" alt="SpecPM"></a><a
+    href="https://github.com/0al-spec/Hypercode"><img src="assets/hypercode.svg" width="21%" alt="Hypercode"></a>
+</p>
 
-I’ve been an iOS developer since 2011. These days, I’m focused on **agentic workflows**, **specification-driven development**, and building tools that make codebases more **structured, verifiable, and AI-friendly**.
+## From intent to outcome
 
-## What I care about
+I’ve been building iOS apps since 2011. Today I work on **zero-trust agentic development**.
 
-- **Specs as first-class artifacts** (PRDs, work plans, executable constraints)
-- **Agent-friendly repos** (clear boundaries, tooling, and automation)
-- **Verification over vibes** (tests, gates, diagnostics, metrics)
-- **Developer experience** that stays sharp even when agents write a lot of code
+Suppose I ask a coding agent to revoke my access. It removes a permission. Its test passes.
 
-## Social
+**I’m still signed in on my phone. What happens when I pull to refresh?**
 
-[VK](https://vk.com/objc) | [LinkedIn](https://www.linkedin.com/in/egormerkushev) | [X](https://x.com/egormerkushev)
+I want to see the server deny that next request. I’m building [**SpecGraph**](https://github.com/0al-spec/SpecGraph) to trace the path from the words “revoke access” to the code, the test and the response my phone actually gets.
 
-## My Projects
+**[Try SpecGraph →](https://github.com/0al-spec/SpecGraph#try-specdraft)** Draft the access rule and preview it locally. No model or API key required.
 
-Here are a few projects I’m actively working on and excited to share.
+### Inside [0AL — Zero-trust Agents Layer](https://github.com/0al-spec)
 
-1. [0AL — Zero-trust Agents Layer](https://github.com/0al-spec)  
-   A long-term effort to bring **zero-trust principles** to agentic systems, with a focus on identity, boundaries, and safe execution.
+For every task I delegate, I want to define what the agent may change and how someone else can verify the outcome.
 
-   - **Agent Passport:** [github.com/0al-spec/agent-passport](https://github.com/0al-spec/agent-passport)
-   - **Hypercode:** [github.com/0al-spec/Hypercode](https://github.com/0al-spec/Hypercode)
-   - **Hyperprompt:** [github.com/0al-spec/Hyperprompt](https://github.com/0al-spec/Hyperprompt)
-   - **Specification-Implementation Balance Metrics:** [github.com/0al-spec/Metrics](https://github.com/0al-spec/Metrics)
+- **Intent** · [Ontology](https://github.com/0al-spec/Ontology) defines the terms. [SpecSpace](https://github.com/0al-spec/SpecSpace) visualizes the graph. [SpecPM](https://github.com/0al-spec/SpecPM) manages dependencies between specs.
+- **Authority** · [Agent Passport](https://github.com/0al-spec/agent-passport) describes who an agent is and [what it may access](https://github.com/0al-spec/agent-passport/blob/main/examples/log-processor.passport.yaml).
+- **Verification** · [Feature Passport](https://github.com/0al-spec/FeaturePassport) defines what evidence a feature needs. [SpecLink](https://github.com/0al-spec/SpecLink) ties it to Swift code, tests and [observed calls](https://github.com/0al-spec/SpecLink/tree/main/Examples/Dispatch).
+- **Architecture** · I’m developing [Hypercode](https://github.com/0al-spec/Hypercode) so I can change a system’s deployment context while keeping its structure intact.
 
-2. [XcodeMCPWrapper](https://github.com/SoundBlaster/XcodeMCPWrapper)  
-   An **MCP proxy** that makes the MCP support in **Xcode 26.3** compatible with **Cursor** and other clients that strictly follow the MCP specification.
+[How 0AL began (RU)](https://egormerkushev.ru/2025/08/15/0al-zero-trust-agents-layer/) · [Papers on Specification–Implementation Balance](https://github.com/0al-spec/Metrics)
 
-3. [Flow — Agentic Workflow](https://github.com/SoundBlaster/Flow)  
-   A practical framework for building **repeatable, agent-driven contribution workflows** with clear steps, inputs and outputs, and quality gates.
+### My most starred repositories
 
-4. [SpecificationCore](https://github.com/SoundBlaster/SpecificationCore)  
-   A Swift framework that implements the **Specification Pattern** using modern Swift features such as **property wrappers**, **macros**, and **async/await**.
+- [**XcodeMCPWrapper**](https://github.com/SoundBlaster/XcodeMCPWrapper) lets several MCP clients share one connection to Xcode.
+- [**SwiftJev**](https://github.com/SoundBlaster/SwiftJev) brings typed decisions from TypeSafe’s Jev model to Swift.
+- [**Flow**](https://github.com/SoundBlaster/Flow) guides coding agents from planning through review.
+- [**FSD**](https://github.com/SoundBlaster/FSD) demonstrates Feature-Sliced Design in a SwiftUI app.
+- [**SwiftUIBlur**](https://github.com/SoundBlaster/SwiftUIBlur) brings adjustable UIKit blur to SwiftUI.
 
-5. [SpecificationKit](https://github.com/SoundBlaster/SpecificationKit)  
-   Platform-focused integrations and product-level tools built around **SpecificationCore**.
+<details>
+<summary>More libraries and developer tools</summary>
 
-6. [SpecificationConfig](https://github.com/SoundBlaster/SpecificationConfig)  
-   **Specifications for Swift configuration** — validation and composition for configuration models.
+- **Swift** · [SpecificationCore](https://github.com/SoundBlaster/SpecificationCore) · [SpecificationKit](https://github.com/SoundBlaster/SpecificationKit) · [SpecificationConfig](https://github.com/SoundBlaster/SpecificationConfig) · [ScreenKit](https://github.com/SoundBlaster/ScreenKit) · [Patchwork](https://github.com/SoundBlaster/Patchwork)
+- **Tools** · [Hyperprompt](https://github.com/0al-spec/Hyperprompt) · [Screener](https://github.com/SoundBlaster/Screener) · [docc2context](https://github.com/SoundBlaster/docc2context) · [BuildHunter](https://github.com/SoundBlaster/BuildHunter) · [ISOInspector](https://github.com/SoundBlaster/ISOInspector)
 
-7. [ScreenKit](https://github.com/SoundBlaster/ScreenKit)  
-   A modern, functional API for UIKit screens without subclassing `UIViewController`.
+</details>
 
-8. [Patchwork](https://github.com/SoundBlaster/Patchwork)  
-   A seamless path for migrating legacy UIKit content to SwiftUI.
+### On the App Store
 
-9. [ISOInspector](https://github.com/SoundBlaster/ISOInspector)  
-   A complex monorepo combining a cross-platform **ISO BMFF parser** with a **SwiftUI app**—MP4 boxes, tracks, atoms, and all the fun stuff.
+I’ve also built a tool for sorting a box of markers by color, a photo compressor, a racing game with a track editor and a little digital rain for Apple TV.
 
-10. [docc2context](https://github.com/SoundBlaster/docc2context)  
-    A **DocC-to-Markdown converter** for **LLM-readable documentation**, with a web service in progress.
+<p align="center">
+  <a href="https://apps.apple.com/us/app/markermap-sort-by-color/id6849642815"><img src="assets/markermap.svg" width="24%" alt="MarkerMap"></a><a
+    href="https://apps.apple.com/us/app/7-of-10/id6819879067"><img src="assets/7of10.svg" width="24%" alt="7 of 10"></a><a
+    href="https://apps.apple.com/us/app/voxel-race/id6835211727"><img src="assets/voxelrace.svg" width="24%" alt="Voxel Race"></a><a
+    href="https://apps.apple.com/us/app/dreams-tv/id6826786729"><img src="assets/dreams-tv.svg" width="24%" alt="Dreams TV"></a>
+</p>
 
----
-
-If any of this resonates, feel free to open an issue, start a discussion, or just say hi 🙂
+[All my apps](https://apps.apple.com/us/developer/egor-merkushev/id736197153) · [Blog](https://egormerkushev.ru/) · [LinkedIn](https://www.linkedin.com/in/egormerkushev) · [X](https://x.com/egormerkushev) · [VK](https://vk.com/objc)

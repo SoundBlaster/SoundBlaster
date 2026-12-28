@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1584" height="344" viewBox="0 0 1584 344">
+  <title>SoundBlaster waveform</title>
+  <g id="wave" transform="translate(0 130)" fill="none">
+    <defs>
+      <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="316" y1="0" x2="1548" y2="0">
+        <stop stop-color="#abece9"/>
+        <stop offset=".23" stop-color="#5ddacf"/>
+        <stop offset=".35" stop-color="#73c7e9" stop-opacity="0.2"/>
+        <stop offset=".50" stop-color="#83bcff"/>
+        <stop offset=".62" stop-color="#a6b6ff" stop-opacity="0.2"/>
+        <stop offset=".75" stop-color="#c6a6ff"/>
+        <stop offset=".90" stop-color="#efb1b6" stop-opacity="0.2"/>
+        <stop offset="1" stop-color="#ffbc87"/>
+      </linearGradient>
+      <!-- The control points on either side of x=932 have equal heights and opposite slopes. -->
+      <path id="tone" d="M316 0
+        C345 -19 375 -38 404 -38 S463 -23 492 0 S551 48 580 48 S639 26 668 0
+        S727 -50 756 -50 S815 -27 844 0 S903 52 932 52
+        S991 27 1020 0 S1079 -50 1108 -50 S1167 -26 1196 0
+        S1255 48 1284 48 S1343 23 1372 0 S1431 -38 1460 -38 S1519 -19 1548 0"/>
+      <!-- Compensate stroke widths for the vertical scale of each trace. -->
+      <g id="harmonics">
+        <use xlink:href="#tone" transform="scale(1 1.000)" stroke-width="1.29"/>
+        <use xlink:href="#tone" transform="scale(1 0.857)" stroke-width="1.51"/>
+        <use xlink:href="#tone" transform="scale(1 0.714)" stroke-width="1.81"/>
+        <use xlink:href="#tone" transform="scale(1 0.571)" stroke-width="2.26"/>
+        <use xlink:href="#tone" transform="scale(1 0.429)" stroke-width="3.01"/>
+        <use xlink:href="#tone" transform="scale(1 0.286)" stroke-width="4.52"/>
+        <use xlink:href="#tone" transform="scale(1 0.143)" stroke-width="9.03"/>
+      </g>
+    </defs>
+    <g stroke="url(#spectrum)" stroke-opacity="0.71">
+      <path d="M316 0H1548" stroke-width="1.29"/>
+      <use xlink:href="#harmonics"/>
+      <use xlink:href="#harmonics" transform="scale(1 -1)"/>
+    </g>
+    <g fill="#15263b" stroke="url(#spectrum)" stroke-width="2.5">
+      <circle cx="316" r="5.5"/><circle cx="1548" r="5.5"/>
+    </g>
+  </g>
+</svg>
